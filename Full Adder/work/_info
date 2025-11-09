@@ -1,0 +1,83 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dJ:/Antar Karati/Verilog HDL/Half Adder
+vFullAdder
+Z0 !s110 1762664308
+!i10b 1
+!s100 GJfG434^;kMj^b_f[ci;41
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I2m_P]Kh^nfn>d@1AMbo2[2
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dJ:/Antar Karati/DSD Lab/Full Adder
+Z4 w1762664299
+Z5 8J:/Antar Karati/DSD Lab/Full Adder/FullAdder.v
+Z6 FJ:/Antar Karati/DSD Lab/Full Adder/FullAdder.v
+!i122 1
+L0 13 9
+Z7 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z8 !s108 1762664308.000000
+!s107 J:/Antar Karati/DSD Lab/Full Adder/FullAdder.v|
+Z9 !s90 -reportprogress|300|-work|work|-stats=none|J:/Antar Karati/DSD Lab/Full Adder/FullAdder.v|
+!i113 1
+Z10 o-work work
+Z11 tCvgOpt 0
+n@full@adder
+vHalfAdder
+R0
+!i10b 1
+!s100 g@WJCzCZ4CEKli2i^3gmE0
+R1
+I>9Q2YDUZ?T:[K^N:V@R2B2
+R2
+R3
+R4
+R5
+R6
+!i122 1
+L0 1 6
+R7
+r1
+!s85 0
+31
+R8
+Z12 !s107 J:/Antar Karati/DSD Lab/Full Adder/FullAdder.v|
+R9
+!i113 1
+R10
+R11
+n@half@adder
+vtb_FA
+R0
+!i10b 1
+!s100 e7dK9P=zTAR]BBC3bmPT12
+R1
+I>UQC_a9W`f[@3Sg`PE6SH2
+R2
+R3
+R4
+R5
+R6
+!i122 1
+L0 27 17
+R7
+r1
+!s85 0
+31
+R8
+R12
+R9
+!i113 1
+R10
+R11
+ntb_@f@a

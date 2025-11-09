@@ -1,0 +1,10 @@
+{J:/Antar Karati/DSD Lab/HA.v} {1 {vlog -work work -stats=none {J:/Antar Karati/DSD Lab/HA.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 2020.1 Compiler 2020.02 Feb 28 2020
+-- Compiling module HalfAdder
+-- Compiling module FullAdder
+-- Compiling module tb_FA
+
+Top level modules:
+	tb_FA
+
+} {} {}}

@@ -1,0 +1,21 @@
+module HalfAdder(S,C,A,B);
+	input A,B;
+	output S,C;
+	xor(S,A,B);
+	and(C,A,B);
+endmodule
+
+
+//////////////////
+
+
+
+module FullAdder(S,Cout,A,B,Cin);
+	input A,B,Cin;
+	output S,Cout;
+	wire w1,w2,w3;
+	
+	HalfAdder h1(w1,w2,A,B);
+	HalfAdder h2(S,w3,w1,Cin);
+	or(Cout,w3,w2);
+endmodule
